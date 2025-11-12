@@ -1,0 +1,11 @@
+:root{--blue:#024a6b;--green:#a8e0b0;--muted:#6b7785}
+body{font-family:Inter,Arial,Helvetica,sans-serif;margin:0;background:#f4f7fb;color:#0b2545}
+.top{display:flex;align-items:center;padding:16px;background:white;box-shadow:0 1px 4px rgba(2,20,40,0.04)}
+.logo{width:64px;height:64px;margin-right:12px;border-radius:8px}
+.app .container{max-width:1100px;margin:18px auto;padding:0 16px}
+.card{background:white;padding:14px;border-radius:10px;box-shadow:0 2px 6px rgba(2,20,40,0.04);margin-top:16px}
+.auth{max-width:420px;margin:28px auto;padding:18px;text-align:center}
+input{display:block;width:100%;padding:8px;margin:8px 0;border-radius:8px;border:1px solid #e2e8f0}
+button{background:var(--blue);color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+.table{width:100%;border-collapse:collapse;margin-top:12px}
+.table th,.table td{padding:8px;border-bottom:1px solid #eef2f7;text-align:left}
